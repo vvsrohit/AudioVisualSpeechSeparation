@@ -1,0 +1,17 @@
+venv/
+
+__pycache__/
+
+.ipynb_checkpoints/
+
+*.pyc
+
+checkpoints/
+
+outputs/
+
+data/raw/
+
+data/processed/
+
+.envgit
